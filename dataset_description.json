@@ -1,0 +1,22 @@
+{
+  "Name": "Supporting data for: \"Steady state visual evoked potentials in reading aloud: Effects of lexicality, frequency and orthographic familiarity\"",
+  "BIDSVersion": "1.10.0",
+  "DatasetType": "raw",
+  "License": "CC-BY-4.0",
+  "Authors": [
+    "Montani Veronica"
+  ],
+  "SourceDatasets": [
+    {
+      "DOI": "10.5281/zenodo.2577156",
+      "URL": "https://zenodo.org/records/2577156"
+    }
+  ],
+  "ReferencesAndLinks": [
+    "https://doi.org/10.1016/j.bandl.2019.01.004",
+    "https://zenodo.org/records/2577156",
+    "https://doi.org/10.5281/zenodo.2577155"
+  ],
+  "Version": "1.0.1",
+  "HowToAcknowledge": "Please cite the original data release and associated publication listed in SourceDatasets and ReferencesAndLinks."
+}
