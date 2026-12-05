@@ -1,0 +1,81 @@
+{
+  "version": "2.0",
+  "pipeline_stage": "validated",
+  "authors": {
+    "Montani Veronica": {
+      "orcid": "0000-0002-4614-3002",
+      "affiliations": [
+        {
+          "name": "Aix-Marseille University"
+        }
+      ]
+    }
+  },
+  "related_identifiers": [
+    {
+      "identifier": "10.5281/zenodo.2577156",
+      "identifier_type": "DOI",
+      "relation_type": "IsDerivedFrom"
+    },
+    {
+      "identifier": "10.1016/j.bandl.2019.01.004",
+      "identifier_type": "DOI",
+      "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "10.5281/zenodo.2577155",
+      "identifier_type": "DOI",
+      "relation_type": "References"
+    },
+    {
+      "identifier": "https://github.com/nemarDatasets/nm001201",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "https://nemar.org/dataset/nm001201",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    }
+  ],
+  "title": "Supporting data for: \"Steady state visual evoked potentials in reading aloud: Effects of lexicality, frequency and orthographic familiarity\"",
+  "license": "CC-BY-4.0",
+  "dataset_type": "raw",
+  "resource_type_general": "Dataset",
+  "modalities": [
+    "eeg"
+  ],
+  "resource_type_specific": "EEG Dataset",
+  "sizes": [
+    "3.11 GB (17 files)"
+  ],
+  "formats": [
+    ".bdf",
+    ".json",
+    ".tsv",
+    ".yml"
+  ],
+  "description": "Raw EEG recordings from 16 participants performing a reading-aloud task with steady-state visual evoked potentials (SSVEP). The data support a study of how lexicality, word frequency and orthographic familiarity affect SSVEP responses during reading aloud. Recordings were made with a Biosemi system at 512 Hz and converted to BIDS without altering the signal values.",
+  "methods_description": "EEG was recorded with a Biosemi system at a sampling frequency of 512 Hz. The 16 original BDF files were converted to BIDS without filtering, resampling or channel removal; only header date, patient and recording fields were anonymised.",
+  "keywords": [
+    {
+      "term": "EEG"
+    },
+    {
+      "term": "steady-state visual evoked potentials"
+    },
+    {
+      "term": "reading aloud"
+    },
+    {
+      "term": "lexicality"
+    },
+    {
+      "term": "word frequency"
+    },
+    {
+      "term": "orthographic familiarity"
+    }
+  ],
+  "source_hash": "d3ebffc351b76145fccbfec8e76f6e84470ea04dacb76cdf80c19a68b9478b9b"
+}
