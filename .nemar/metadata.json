@@ -1,6 +1,11 @@
 {
   "version": "2.0",
   "pipeline_stage": "validated",
+  "title": "Supporting data for: \"Steady state visual evoked potentials in reading aloud: Effects of lexicality, frequency and orthographic familiarity\"",
+  "description": "Raw EEG recordings from 16 participants performing a reading-aloud task with steady-state visual evoked potentials (SSVEP). The study examined effects of lexicality, word frequency and orthographic familiarity on visual evoked responses. Data were recorded with a Biosemi system at 512 Hz and packaged in BIDS from the original BDF files.",
+  "methods_description": "EEG was recorded with a Biosemi system at 512 Hz during an SSVEP reading-aloud paradigm. The original BDF files were copied unmodified into BIDS, with only header date, patient and recording fields anonymised.",
+  "license": "CC-BY-4.0",
+  "dataset_type": "raw",
   "authors": {
     "Montani Veronica": {
       "orcid": "0000-0002-4614-3002",
@@ -11,6 +16,26 @@
       ]
     }
   },
+  "keywords": [
+    {
+      "term": "EEG"
+    },
+    {
+      "term": "steady-state visual evoked potentials"
+    },
+    {
+      "term": "reading aloud"
+    },
+    {
+      "term": "lexicality"
+    },
+    {
+      "term": "word frequency"
+    },
+    {
+      "term": "orthographic familiarity"
+    }
+  ],
   "related_identifiers": [
     {
       "identifier": "10.5281/zenodo.2577156",
@@ -38,44 +63,21 @@
       "relation_type": "IsDescribedBy"
     }
   ],
-  "title": "Supporting data for: \"Steady state visual evoked potentials in reading aloud: Effects of lexicality, frequency and orthographic familiarity\"",
-  "license": "CC-BY-4.0",
-  "dataset_type": "raw",
   "resource_type_general": "Dataset",
+  "resource_type_specific": "EEG Dataset",
   "modalities": [
     "eeg"
   ],
-  "resource_type_specific": "EEG Dataset",
   "sizes": [
     "3.11 GB (17 files)"
   ],
   "formats": [
     ".bdf",
+    ".html",
     ".json",
+    ".md",
     ".tsv",
     ".yml"
   ],
-  "description": "Raw EEG recordings from 16 participants performing a reading-aloud task with steady-state visual evoked potentials (SSVEP). The data support a study of how lexicality, word frequency and orthographic familiarity affect SSVEP responses during reading aloud. Recordings were made with a Biosemi system at 512 Hz and converted to BIDS without altering the signal values.",
-  "methods_description": "EEG was recorded with a Biosemi system at a sampling frequency of 512 Hz. The 16 original BDF files were converted to BIDS without filtering, resampling or channel removal; only header date, patient and recording fields were anonymised.",
-  "keywords": [
-    {
-      "term": "EEG"
-    },
-    {
-      "term": "steady-state visual evoked potentials"
-    },
-    {
-      "term": "reading aloud"
-    },
-    {
-      "term": "lexicality"
-    },
-    {
-      "term": "word frequency"
-    },
-    {
-      "term": "orthographic familiarity"
-    }
-  ],
-  "source_hash": "d3ebffc351b76145fccbfec8e76f6e84470ea04dacb76cdf80c19a68b9478b9b"
+  "source_hash": "cc28ff6e5af06b7ea8984b3384d90e7d7c5ee74678b279949f4bf1f53895a43b"
 }
