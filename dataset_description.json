@@ -9,7 +9,8 @@
   "SourceDatasets": [
     {
       "DOI": "10.5281/zenodo.2577156",
-      "URL": "https://zenodo.org/records/2577156"
+      "URL": "https://zenodo.org/records/2577156",
+      "Version": "1"
     }
   ],
   "ReferencesAndLinks": [
@@ -17,6 +18,9 @@
     "https://zenodo.org/records/2577156",
     "https://doi.org/10.5281/zenodo.2577155"
   ],
-  "Version": "1.0.1",
-  "HowToAcknowledge": "Please cite the original data release and associated publication listed in SourceDatasets and ReferencesAndLinks."
+  "Version": "1.0.2",
+  "HowToAcknowledge": "Please cite the original data release and associated publication listed in SourceDatasets and ReferencesAndLinks.",
+  "EthicsApprovals": [
+    "The procedure was approved by the local ethics committee of the University of Aix-Marseille. The experiment was performed in accordance with relevant guidelines and regulations and in accordance with the Declaration of Helsinki."
+  ]
 }
