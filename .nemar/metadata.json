@@ -2,7 +2,7 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Supporting data for: \"Steady state visual evoked potentials in reading aloud: Effects of lexicality, frequency and orthographic familiarity\"",
-  "description": "Raw EEG recordings from 16 participants performing a reading-aloud task with steady-state visual evoked potentials (SSVEP). The study examined effects of lexicality, word frequency and orthographic familiarity on visual evoked responses. Data were recorded with a Biosemi system at 512 Hz and packaged in BIDS from the original BDF files.",
+  "description": "Raw EEG recordings from 16 participants performing a reading-aloud task designed to elicit steady state visual evoked potentials (SSVEPs). The study examined the effects of lexicality, word frequency and orthographic familiarity on the SSVEP response. Data were recorded with a Biosemi system at 512 Hz and are packaged in BIDS from the original BDF files.",
   "methods_description": "EEG was recorded with a Biosemi system at 512 Hz during an SSVEP reading-aloud paradigm. The original BDF files were copied unmodified into BIDS, with only header date, patient and recording fields anonymised.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
@@ -21,7 +21,7 @@
       "term": "EEG"
     },
     {
-      "term": "steady-state visual evoked potentials"
+      "term": "steady state visual evoked potentials"
     },
     {
       "term": "reading aloud"
@@ -79,5 +79,5 @@
     ".tsv",
     ".yml"
   ],
-  "source_hash": "cc28ff6e5af06b7ea8984b3384d90e7d7c5ee74678b279949f4bf1f53895a43b"
+  "source_hash": "a9fcc0c0e5a9fcb031a923a0eb7b6a9653d8d951199f88aae4a2871c3abfd865"
 }
