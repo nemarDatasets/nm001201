@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Supporting data for: \"Steady state visual evoked potentials in reading aloud: Effects of lexicality, frequency and orthographic familiarity\"",
-  "description": "Raw EEG recordings from 16 participants performing a reading-aloud task designed to elicit steady state visual evoked potentials (SSVEPs). The study examined the effects of lexicality, word frequency and orthographic familiarity on the SSVEP response. Data were recorded with a Biosemi system at 512 Hz and are packaged in BIDS from the original BDF files.",
-  "methods_description": "EEG was recorded with a Biosemi system at 512 Hz during an SSVEP reading-aloud paradigm. The original BDF files were copied unmodified into BIDS, with only header date, patient and recording fields anonymised.",
+  "description": "Raw EEG recordings from 16 participants performing a reading-aloud task with steady-state visual evoked potentials (SSVEP) stimulation. The study examined effects of lexicality, word frequency and orthographic familiarity on SSVEP responses during reading aloud. Data were recorded with a Biosemi system at 512 Hz and are provided as the original BDF files packaged in BIDS.",
+  "methods_description": "EEG was recorded with a Biosemi system at a sampling rate of 512 Hz during an SSVEP reading-aloud paradigm. Original BDF files were copied unmodified into BIDS, with only header date, patient and recording fields anonymised.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -21,7 +21,7 @@
       "term": "EEG"
     },
     {
-      "term": "steady state visual evoked potentials"
+      "term": "steady-state visual evoked potentials"
     },
     {
       "term": "reading aloud"
@@ -34,6 +34,11 @@
     },
     {
       "term": "orthographic familiarity"
+    },
+    {
+      "term": "Evoked Potentials, Visual",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D005074"
     }
   ],
   "related_identifiers": [
@@ -50,7 +55,7 @@
     {
       "identifier": "10.5281/zenodo.2577155",
       "identifier_type": "DOI",
-      "relation_type": "References"
+      "relation_type": "IsDerivedFrom"
     },
     {
       "identifier": "https://github.com/nemarDatasets/nm001201",
@@ -79,5 +84,5 @@
     ".tsv",
     ".yml"
   ],
-  "source_hash": "a9fcc0c0e5a9fcb031a923a0eb7b6a9653d8d951199f88aae4a2871c3abfd865"
+  "source_hash": "4342f448848d46811c6d3c1973c968273e154e1d6648c568c9c9d5bbdb36ee7d"
 }
